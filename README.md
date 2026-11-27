@@ -1,2 +1,7 @@
-# mysnip-releases
-MySnip installers and update manifests (binaries only)
+# MySnip releases
+
+Установщики и манифест обновлений [MySnip](https://github.com/AKprog00/mysnip). Исходники — в приватном репозитории; здесь только бинарники.
+
+**Скачать:** [последняя версия](https://github.com/AKprog00/mysnip-releases/releases/latest). Права администратора не нужны.
+
+Программа обновляется сама: читает `latest.json` из последнего релиза и ставит новую версию, только если файл подписан ключом релизов (ECDSA P-256), а SHA-256 установщика совпадает с указанным.
