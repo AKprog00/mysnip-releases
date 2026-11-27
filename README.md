@@ -1,7 +1,7 @@
 # MySnip releases
 
-Установщики и манифест обновлений [MySnip](https://github.com/AKprog00/mysnip). Исходники — в приватном репозитории; здесь только бинарники.
+Installers and the update manifest of [MySnip](https://github.com/AKprog00/mysnip), a fast screenshot tool for Windows. The source code is private; this repository holds binaries only.
 
-**Скачать:** [последняя версия](https://github.com/AKprog00/mysnip-releases/releases/latest). Права администратора не нужны.
+**Download:** [latest version](https://github.com/AKprog00/mysnip-releases/releases/latest). No admin rights needed.
 
-Программа обновляется сама: читает `latest.json` из последнего релиза и ставит новую версию, только если файл подписан ключом релизов (ECDSA P-256), а SHA-256 установщика совпадает с указанным.
+The app updates itself: it reads `latest.json` from the latest release and installs the new version only if the file is signed by the release key (ECDSA P-256) and the installer matches the SHA-256 listed in it.
